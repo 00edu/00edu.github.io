@@ -1,0 +1,1 @@
+(function(){var c=document.querySelector('.js-chat');if(!c)return;if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;c.classList.add('is-play');})();
